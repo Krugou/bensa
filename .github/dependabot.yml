@@ -5,6 +5,34 @@ updates:
   # NPM dependencies
   # ------------------------
   - package-ecosystem: 'npm'
+    directories:
+      - '/'
+      - '/web'
+      - '/bot'
+      - '/admin'
+      - '/admin/client'
+      - '/admin/server'
+    schedule:
+      interval: 'daily'
+      time: '07:00'
+      timezone: 'UTC'
+
+    open-pull-requests-limit: 10
+
+    groups:
+      minor-and-patch:
+        update-types:
+          - 'minor'
+          - 'patch'
+
+      major:
+        update-types:
+          - 'major'
+
+  # ------------------------
+  # GitHub Actions
+  # ------------------------
+  - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:
       interval: 'daily'
@@ -19,18 +47,6 @@ updates:
           - 'minor'
           - 'patch'
 
-  # ------------------------
-  # GitHub Actions
-  # ------------------------
-  - package-ecosystem: 'github-actions'
-    directory: '/'
-    schedule:
-      interval: 'daily'
-      time: '07:00'
-      timezone: 'UTC'
-
-    groups:
-      minor-and-patch:
+      major:
         update-types:
-          - 'minor'
-          - 'patch'
+          - 'major'
