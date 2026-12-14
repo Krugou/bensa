@@ -20,7 +20,7 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "date-fns": "^4.4.0",
-    "firebase": "^13.4.0",
+    "firebase": "^13.5.0",
     "i18next": "^27.2.11",
     "i18next-browser-languagedetector": "^8.3.1",
     "leaflet": "^1.9.4",
@@ -41,16 +41,16 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "oxlint": "^1.97.0",
     "prettier": "^3.10.2",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "^4.70.0",
+    "@rollup/rollup-linux-x64-gnu": "^4.70.2",
     "@tailwindcss/oxide-linux-x64-gnu": "*",
     "lightningcss-linux-x64-gnu": "^1.33.0"
   }
