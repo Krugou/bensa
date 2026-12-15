@@ -1,9 +1,14 @@
 import { config } from 'dotenv';
 import { cert, initializeApp, type ServiceAccount } from 'firebase-admin/app';
 import { FieldValue, getFirestore } from 'firebase-admin/firestore';
-import { mkdirSync, writeFileSync } from 'fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'fs';
 import { dirname, resolve } from 'path';
 import puppeteer from 'puppeteer';
+
+import { extractPriceTable, type RawTable } from './extract.js';
+import { mergeStations, parsePriceTable } from './parse.js';
+import type { GasStation, PriceData } from './types.js';
+import { validateRun, type SourceReport } from './validate.js';
 
 // Load environment variables
 config();
@@ -37,30 +42,6 @@ if (saVar) {
 }
 
 const db = getFirestore();
-
-interface FuelPrice {
-  type: '95' | '98' | 'diesel' | 're85';
-  price: number;
-  updatedAt: string;
-}
-
-interface GasStation {
-  id: string;
-  name: string;
-  brand: string;
-  address: string;
-  city: string;
-  lat: number;
-  lon: number;
-  prices: FuelPrice[];
-  sourceUrl?: string;
-  userFixed?: boolean;
-}
-
-interface PriceData {
-  lastUpdated: string;
-  stations: GasStation[];
-}
 
 const TARGET_URLS = [
   'https://polttoaine.net/index.php?t=PK-Seutu',
@@ -173,147 +154,61 @@ async function geocodeAddress(
 }
 
 /**
- * Scrapes gas prices from polttoaine.net multiple pages.
+ * Scrapes every source page. Returns the merged stations and a per-page report,
+ * so a page that failed or changed layout is visible instead of silently skipped.
  */
-async function scrapeGasPrices(): Promise<GasStation[]> {
+async function scrapeGasPrices(now: Date): Promise<{ stations: GasStation[]; sources: SourceReport[] }> {
   console.log('📡 Launching browser...');
   const browser = await puppeteer.launch({
     headless: true,
     args: ['--no-sandbox', '--disable-setuid-sandbox'],
   });
 
-  const allStationsMap = new Map<string, GasStation>();
+  const groups: GasStation[][] = [];
+  const sources: SourceReport[] = [];
+  // Serialised once and run in the page: the extractor must not depend on anything outside itself
+  const extractScript = `(${extractPriceTable.toString()})(document)`;
 
-  for (const url of TARGET_URLS) {
-    console.log(`🌐 Navigating to ${url}...`);
-    const page = await browser.newPage();
-    try {
-      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
-      await page.waitForSelector('#Hinnat table', { timeout: 10000 }).catch(() => null);
+  try {
+    for (const url of TARGET_URLS) {
+      console.log(`🌐 Navigating to ${url}...`);
+      const page = await browser.newPage();
+      try {
+        await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+        await page.waitForSelector('#Hinnat table', { timeout: 10000 }).catch(() => null);
 
-      const stations = await page.evaluate((sourceUrl) => {
-        const rows = document.querySelectorAll('#Hinnat table tbody tr');
-        const results: GasStation[] = [];
-        let currentCity = 'Unknown';
-
-        rows.forEach((row, index) => {
-          const cells = row.querySelectorAll('td');
-
-          if (cells.length === 1 && cells[0].colSpan === 5) {
-            const boldTag = cells[0].querySelector('b');
-            if (boldTag) {
-              currentCity = boldTag.textContent ? boldTag.textContent.trim() : currentCity;
-            }
-            return;
-          }
-
-          if (
-            cells.length === 5 &&
-            !cells[0].classList.contains('Keskihinnat') &&
-            cells[0].textContent &&
-            cells[0].textContent.trim() !== ''
-          ) {
-            const stationCell = cells[0].cloneNode(true) as HTMLElement;
-            const aTag = stationCell.querySelector('a');
-            let mapId = '';
-            if (aTag) {
-              const href = aTag.getAttribute('href');
-              if (href) {
-                const match = /id=(\d+)/.exec(href);
-                if (match) mapId = match[1];
-              }
-              stationCell.removeChild(aTag);
-            }
-
-            const rawName = stationCell.textContent ? stationCell.textContent.trim() : 'Unknown Station';
-            const brand = rawName.split(/[\s,]+/)[0];
-
-            // Parse a cleaner address from the raw name by stripping brand prefix and annotations
-            let cleanAddress = rawName;
-            // Remove brand prefix
-            const knownBrands = ['ABC Deli', 'ABC Automaatti', 'ABC', 'Neste Express', 'Neste K', 'Neste Oil', 'Neste', 'St1', 'Shell', 'SEO', 'Seo', 'Teboil', 'Gulf'];
-            for (const b of knownBrands) {
-              if (cleanAddress.startsWith(b)) {
-                cleanAddress = cleanAddress.slice(b.length);
-                break;
-              }
-            }
-            cleanAddress = cleanAddress.replace(/^[\s,;:]+/, '');
-            // Remove technical annotations like (*E99+), (Re85 1.384)
-            cleanAddress = cleanAddress.replace(/\(\*?[A-Za-z0-9+]+\)/g, '');
-            cleanAddress = cleanAddress.replace(/\(Re85\s+[0-9.,]+\)/gi, '');
-            cleanAddress = cleanAddress.replace(/\s{2,}/g, ' ').trim();
-            cleanAddress = cleanAddress.replace(/[,;]+$/, '').trim();
-
-            const parsePrice = (cell: Element): number => {
-              const text = cell.textContent ? cell.textContent.replace(/\*/g, '').trim() : '';
-              return text === '-' || text === '' ? 0 : parseFloat(text.replace(',', '.'));
-            };
-
-            const prices: FuelPrice[] = [];
-            const now = new Date().toISOString();
-            const price95 = parsePrice(cells[2]);
-            const price98 = parsePrice(cells[3]);
-            const diesel = parsePrice(cells[4]);
-
-            if (price95 > 0) prices.push({ type: '95', price: price95, updatedAt: now });
-            if (price98 > 0) prices.push({ type: '98', price: price98, updatedAt: now });
-            if (diesel > 0) prices.push({ type: 'diesel', price: diesel, updatedAt: now });
-
-            // Extra: Extract RE85 from name if present (e.g. "St1 ... (Re85 1.384)")
-            const re85Match = /\(Re85\s+([0-9,.]+)\)/i.exec(rawName);
-            if (re85Match) {
-              const re85Price = parseFloat(re85Match[1].replace(',', '.'));
-              if (re85Price > 0) {
-                prices.push({ type: 're85', price: re85Price, updatedAt: now });
-              }
-            }
-
-            if (prices.length > 0) {
-              results.push({
-                id: mapId ? `station-${mapId}` : `station-${index}-${currentCity}`,
-                name: rawName,
-                brand: brand,
-                address: cleanAddress || rawName,
-                city: currentCity,
-                lat: 0,
-                lon: 0,
-                prices: prices,
-                sourceUrl: sourceUrl,
-              });
-            }
-          }
-        });
-        return results;
-      }, url);
-
-      stations.forEach((s) => {
-        const existing = allStationsMap.get(s.id);
-        if (!existing) {
-          allStationsMap.set(s.id, s);
-        } else {
-          // Merge prices if we found the same station on multiple pages
-          s.prices.forEach(newPrice => {
-            const pIdx = existing.prices.findIndex(p => p.type === newPrice.type);
-            if (pIdx === -1) {
-              existing.prices.push(newPrice);
-            } else if (new Date(newPrice.updatedAt) > new Date(existing.prices[pIdx].updatedAt)) {
-              existing.prices[pIdx] = newPrice;
-            }
-          });
+        const table = (await page.evaluate(extractScript)) as RawTable;
+        const result = parsePriceTable(table, url, now);
+        if (result.undatedRows > 0) {
+          console.warn(`   ⚠️ ${result.undatedRows} rows without a readable date on ${url}`);
         }
-      });
-    } catch (err) {
-      console.error(`❌ Failed to scrape ${url}:`, err);
-    } finally {
-      await page.close();
+        console.log(`   ✅ ${result.stations.length} stations`);
+        groups.push(result.stations);
+        sources.push({ url, stationCount: result.stations.length, errors: result.errors });
+      } catch (err) {
+        console.error(`❌ Failed to scrape ${url}:`, err);
+        sources.push({ url, stationCount: 0, errors: [] });
+      } finally {
+        await page.close();
+      }
+      await delay(1000);
     }
-    // Small delay between pages
-    await delay(1000);
+  } finally {
+    await browser.close();
   }
 
-  await browser.close();
-  return Array.from(allStationsMap.values());
+  return { stations: mergeStations(groups), sources };
+}
+
+/** The last published data, used as the baseline for sanity checks. */
+function readPreviousData(path: string): PriceData | null {
+  if (!existsSync(path)) return null;
+  try {
+    return JSON.parse(readFileSync(path, 'utf-8')) as PriceData;
+  } catch (err) {
+    console.warn('⚠️ Could not read previous prices.json, sanity checks will run without a baseline:', err);
+    return null;
+  }
 }
 
 /**
@@ -480,20 +375,38 @@ async function saveToFirestore(stations: GasStation[]): Promise<void> {
  */
 async function main(): Promise<void> {
   console.log('⛽ Bensa Scraper starting...');
+  const now = new Date();
+  const outputPath = resolve(import.meta.dirname, '..', '..', 'web', 'public', 'api', 'prices.json');
 
   try {
-    const scrapedStations = await scrapeGasPrices();
-    console.log(`✅ Scraped total ${scrapedStations.length} unique stations`);
+    const { stations: scraped, sources } = await scrapeGasPrices(now);
+    console.log(`✅ Scraped total ${scraped.length} unique stations`);
 
-    const finalStations = await processStationsWithGeocoding(scrapedStations);
+    const validation = validateRun(scraped, sources, readPreviousData(outputPath), now);
+    validation.warnings.forEach((w) => console.warn(`   ⚠️ ${w}`));
+
+    if (!validation.ok) {
+      validation.fatal.forEach((f) => console.error(`   🛑 ${f}`));
+      console.error('❌ Sanity checks failed: keeping the last good data, nothing was saved.');
+      await db.collection('scraper_runs').add({
+        timestamp: FieldValue.serverTimestamp(),
+        status: 'rejected',
+        stationCount: scraped.length,
+        reasons: validation.fatal,
+        warnings: validation.warnings.slice(0, 50),
+        sources,
+      });
+      process.exit(1);
+    }
+
+    const finalStations = await processStationsWithGeocoding(validation.stations);
 
     const output: PriceData = {
-      lastUpdated: new Date().toISOString(),
+      lastUpdated: now.toISOString(),
       stations: finalStations,
     };
 
     try {
-      const outputPath = resolve(import.meta.dirname, '..', '..', 'web', 'public', 'api', 'prices.json');
       mkdirSync(dirname(outputPath), { recursive: true });
       writeFileSync(outputPath, JSON.stringify(output, null, 2), 'utf-8');
       console.log(`📁 Written to local JSON: ${outputPath}`);
@@ -507,11 +420,18 @@ async function main(): Promise<void> {
       timestamp: FieldValue.serverTimestamp(),
       stationCount: finalStations.length,
       status: 'success',
+      rejectedPrices: validation.rejectedPrices,
+      warnings: validation.warnings.slice(0, 50),
+      sources,
     });
 
     console.log('🎉 Done!');
   } catch (error) {
     console.error('❌ Scraping failed:', error);
+    await db
+      .collection('scraper_runs')
+      .add({ timestamp: FieldValue.serverTimestamp(), status: 'failed', error: String(error) })
+      .catch(() => undefined);
     process.exit(1);
   }
 }

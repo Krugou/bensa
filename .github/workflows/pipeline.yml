@@ -122,6 +122,8 @@ jobs:
         run: npm ci
       - name: Tuning the Engine (Build Bot)
         run: npm run build -w bensa-bot
+      - name: Testing the Engine (Test Bot)
+        run: npm run test -w bensa-bot -- --run
 
       - name: Storing Scraper (Upload Artifact)
         uses: actions/upload-artifact@v7
