@@ -1,3 +1,9 @@
+## [1.4.2](https://github.com/Krugou/bensa/compare/v1.4.1...v1.4.2) (2026-12-15)
+
+### Bug Fixes
+
+- **bot:** use real report dates and validate scrapes before saving ([903b769](https://github.com/Krugou/bensa/commit/903b76957e4292b442d95cd244b760d3a4a63645))
+
 ## [1.4.1](https://github.com/Krugou/bensa/compare/v1.4.0...v1.4.1) (2026-11-09)
 
 ### Bug Fixes
