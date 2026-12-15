@@ -1,8 +1,8 @@
 name: ⛽ Bensa Price Scraper
 
 on:
-  push:
-    branches: [main]
+  # No push trigger: a scrape on every push commits prices.json while the
+  # pipeline's release job is running, which makes semantic-release skip.
   schedule:
     - cron: '0 */2 * * *' # Run every 2 hours
   workflow_dispatch: # Allow manual trigger
