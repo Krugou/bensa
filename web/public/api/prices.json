@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T04:10:36.888Z",
+  "lastUpdated": "2026-12-18T06:15:09.417Z",
   "stations": [
     {
       "id": "station-314",
@@ -730,6 +730,38 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
     },
     {
+      "id": "station-2768",
+      "name": "ABC, Malminkartano Hankasuontie 1 (E85 1.728)",
+      "brand": "ABC",
+      "address": "Malminkartano Hankasuontie 1",
+      "city": "Helsinki",
+      "lat": 60.2451432,
+      "lon": 24.8472028,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.843,
+          "updatedAt": "2026-12-18T06:15:09.417Z"
+        },
+        {
+          "type": "98",
+          "price": 1.943,
+          "updatedAt": "2026-12-18T06:15:09.417Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.176,
+          "updatedAt": "2026-12-18T06:15:09.417Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.728,
+          "updatedAt": "2026-12-18T06:15:09.417Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
+    },
+    {
       "id": "station-2429",
       "name": "Neste Oil Express, Munkkivuori Ulvilantie 6",
       "brand": "Neste",
@@ -1026,38 +1058,6 @@
         {
           "type": "diesel",
           "price": 2.319,
-          "updatedAt": "2026-12-16T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
-    },
-    {
-      "id": "station-2768",
-      "name": "ABC, Malminkartano Hankasuontie 1 (E85 1.728)",
-      "brand": "ABC",
-      "address": "Malminkartano Hankasuontie 1",
-      "city": "Helsinki",
-      "lat": 60.2451432,
-      "lon": 24.8472028,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.891,
-          "updatedAt": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 1.991,
-          "updatedAt": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.195,
-          "updatedAt": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "type": "re85",
-          "price": 1.728,
           "updatedAt": "2026-12-16T10:00:00.000Z"
         }
       ],
@@ -3338,6 +3338,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Turun_seutu"
     },
     {
+      "id": "station-2733",
+      "name": "ABC, Piilipuunkatu 2 (E85 1.738), 8-tie",
+      "brand": "ABC",
+      "address": "Piilipuunkatu 2, 8-tie",
+      "city": "Raisio",
+      "lat": 60.5054644,
+      "lon": 22.1600403,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.955,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.065,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.738,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Turun_seutu"
+    },
+    {
       "id": "station-254",
       "name": "ABC, Prisma Mylly Myllykatu 2",
       "brand": "ABC",
@@ -4062,6 +4089,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
     },
     {
+      "id": "station-x-kaustinen-st1-valtatie-13",
+      "name": "St1, Valtatie 13",
+      "brand": "St1",
+      "address": "Valtatie 13",
+      "city": "Kaustinen",
+      "lat": 0,
+      "lon": 0,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.014,
+          "updatedAt": "2026-12-18T06:15:09.417Z"
+        },
+        {
+          "type": "98",
+          "price": 2.124,
+          "updatedAt": "2026-12-18T06:15:09.417Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.384,
+          "updatedAt": "2026-12-18T06:15:09.417Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
+    },
+    {
       "id": "station-x-vihti-abc-nummela-naaranpajuntie-3",
       "name": "ABC, Nummela Naaranpajuntie 3 (E85 1.656)",
       "brand": "ABC",
@@ -4255,33 +4309,6 @@
         {
           "type": "re85",
           "price": 1.385,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
-    },
-    {
-      "id": "station-x-riihimaki-abc-prisma-voimalankatu-2",
-      "name": "ABC, Prisma Voimalankatu 2",
-      "brand": "ABC",
-      "address": "Prisma Voimalankatu 2",
-      "city": "Riihimäki",
-      "lat": 60.7314502,
-      "lon": 24.7769144,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.999,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.109,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.365,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         }
       ],
