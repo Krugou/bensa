@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-18T06:15:09.417Z",
+  "lastUpdated": "2026-12-18T08:11:57.087Z",
   "stations": [
+    {
+      "id": "station-2699",
+      "name": "ABC, Juvankartanontie 33 (E85 1.728)",
+      "brand": "ABC",
+      "address": "Juvankartanontie 33",
+      "city": "Espoo",
+      "lat": 60.269316,
+      "lon": 24.7589189,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.843,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 1.943,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.163,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.728,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
+    },
     {
       "id": "station-314",
       "name": "St1, Auroranportti Kylänportti 16, Kehä III (E18)",
@@ -390,33 +422,6 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
     },
     {
-      "id": "station-1034",
-      "name": "St1, Sepänkylä Palomiehentie 2",
-      "brand": "St1",
-      "address": "Sepänkylä Palomiehentie 2",
-      "city": "Espoo",
-      "lat": 60.2085385,
-      "lon": 24.7440362,
-      "prices": [
-        {
-          "type": "95",
-          "price": 2.011,
-          "updatedAt": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.111,
-          "updatedAt": "2026-12-16T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.329,
-          "updatedAt": "2026-12-16T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
-    },
-    {
       "id": "station-84",
       "name": "ABC, Nihtisilta 4",
       "brand": "ABC",
@@ -438,6 +443,33 @@
         {
           "type": "diesel",
           "price": 2.348,
+          "updatedAt": "2026-12-16T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
+    },
+    {
+      "id": "station-1034",
+      "name": "St1, Sepänkylä Palomiehentie 2",
+      "brand": "St1",
+      "address": "Sepänkylä Palomiehentie 2",
+      "city": "Espoo",
+      "lat": 60.2085385,
+      "lon": 24.7440362,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.011,
+          "updatedAt": "2026-12-16T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.111,
+          "updatedAt": "2026-12-16T10:00:00.000Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.329,
           "updatedAt": "2026-12-16T10:00:00.000Z"
         }
       ],
@@ -520,38 +552,6 @@
         {
           "type": "diesel",
           "price": 2.439,
-          "updatedAt": "2026-12-15T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
-    },
-    {
-      "id": "station-2699",
-      "name": "ABC, Juvankartanontie 33 (E85 1.728)",
-      "brand": "ABC",
-      "address": "Juvankartanontie 33",
-      "city": "Espoo",
-      "lat": 60.269316,
-      "lon": 24.7589189,
-      "prices": [
-        {
-          "type": "95",
-          "price": 2.099,
-          "updatedAt": "2026-12-15T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.199,
-          "updatedAt": "2026-12-15T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.439,
-          "updatedAt": "2026-12-15T10:00:00.000Z"
-        },
-        {
-          "type": "re85",
-          "price": 1.728,
           "updatedAt": "2026-12-15T10:00:00.000Z"
         }
       ],
@@ -741,22 +741,22 @@
         {
           "type": "95",
           "price": 1.843,
-          "updatedAt": "2026-12-18T06:15:09.417Z"
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         },
         {
           "type": "98",
           "price": 1.943,
-          "updatedAt": "2026-12-18T06:15:09.417Z"
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         },
         {
           "type": "diesel",
           "price": 2.176,
-          "updatedAt": "2026-12-18T06:15:09.417Z"
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         },
         {
           "type": "re85",
           "price": 1.728,
-          "updatedAt": "2026-12-18T06:15:09.417Z"
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         }
       ],
       "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
@@ -1889,6 +1889,65 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Seina_joen_seutu"
     },
     {
+      "id": "station-1568",
+      "name": "ABC, Prisma Länsi-Pori Eteläväylä 2 (E85 1.499), 2-tie",
+      "brand": "ABC",
+      "address": "Prisma Länsi-Pori Eteläväylä 2, 2-tie",
+      "city": "Pori",
+      "lat": 61.4772115,
+      "lon": 21.7573513,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.949,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 2.059,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.152,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.499,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Porin_seutu"
+    },
+    {
+      "id": "station-2464",
+      "name": "St1, Eteläväylä Musanportti 4",
+      "brand": "St1",
+      "address": "Eteläväylä Musanportti 4",
+      "city": "Pori",
+      "lat": 61.4866126,
+      "lon": 21.7972071,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.929,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 2.039,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.122,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Porin_seutu"
+    },
+    {
       "id": "station-1567",
       "name": "Neste Oil, CityMarket Satakunnankatu 23 D",
       "brand": "Neste",
@@ -1911,23 +1970,6 @@
           "type": "diesel",
           "price": 2.131,
           "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Porin_seutu"
-    },
-    {
-      "id": "station-2464",
-      "name": "St1, Eteläväylä Musanportti 4",
-      "brand": "St1",
-      "address": "Eteläväylä Musanportti 4",
-      "city": "Pori",
-      "lat": 61.4866126,
-      "lon": 21.7972071,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.889,
-          "updatedAt": "2026-12-14T10:00:00.000Z"
         }
       ],
       "sourceUrl": "https://polttoaine.net/index.php?t=Porin_seutu"
@@ -2412,6 +2454,165 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
     },
     {
+      "id": "station-982",
+      "name": "St1, Oulunsalo Tetriläntie 2 (Re85 1.335)",
+      "brand": "St1",
+      "address": "Oulunsalo Tetriläntie 2",
+      "city": "Oulu",
+      "lat": 64.9395882,
+      "lon": 25.4310055,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.899,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 2.003,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.199,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.335,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-184",
+      "name": "ABC, Prisma Limingantulli Nuottasaarentie 1 (E85 1.790)",
+      "brand": "ABC",
+      "address": "Prisma Limingantulli Nuottasaarentie 1",
+      "city": "Oulu",
+      "lat": 64.9943549,
+      "lon": 25.4618692,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.881,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 1.991,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.2,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.79,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-1868",
+      "name": "ABC, Tuira Valtatie 43 (E85 1.803)",
+      "brand": "ABC",
+      "address": "Tuira Valtatie 43",
+      "city": "Oulu",
+      "lat": 65.0260529,
+      "lon": 25.4725086,
+      "prices": [
+        {
+          "type": "diesel",
+          "price": 2.464,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.803,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-1113",
+      "name": "Seo, Revontie 1",
+      "brand": "Seo",
+      "address": "Revontie 1",
+      "city": "Oulu",
+      "lat": 65.1759264,
+      "lon": 25.3515069,
+      "prices": [
+        {
+          "type": "diesel",
+          "price": 2.199,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-186",
+      "name": "ABC, Pateniemi Väliahontie 62",
+      "brand": "ABC",
+      "address": "Pateniemi Väliahontie 62",
+      "city": "Oulu",
+      "lat": 65.0803132,
+      "lon": 25.4080673,
+      "prices": [
+        {
+          "type": "diesel",
+          "price": 2.229,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-2312",
+      "name": "ABC, Yli-Ii Karjalantie",
+      "brand": "ABC",
+      "address": "Yli-Ii Karjalantie",
+      "city": "Oulu",
+      "lat": 65.3687902,
+      "lon": 25.8180401,
+      "prices": [
+        {
+          "type": "diesel",
+          "price": 2.379,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-1866",
+      "name": "St1, Karjasilta Poratie 1 (Re85 1.318)",
+      "brand": "St1",
+      "address": "Karjasilta Poratie 1",
+      "city": "Oulu",
+      "lat": 64.9967841,
+      "lon": 25.4815918,
+      "prices": [
+        {
+          "type": "diesel",
+          "price": 2.209,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.318,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
       "id": "station-2867",
       "name": "ABC, Ritaharju Ritakumpu 2 (E85 1.410)",
       "brand": "ABC",
@@ -2438,38 +2639,6 @@
         {
           "type": "re85",
           "price": 1.41,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-1868",
-      "name": "ABC, Tuira Valtatie 43 (E85 1.803)",
-      "brand": "ABC",
-      "address": "Tuira Valtatie 43",
-      "city": "Oulu",
-      "lat": 65.0260529,
-      "lon": 25.4725086,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.882,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.008,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.258,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "re85",
-          "price": 1.803,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         }
       ],
@@ -2520,45 +2689,13 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
     },
     {
-      "id": "station-982",
-      "name": "St1, Oulunsalo Tetriläntie 2 (Re85 1.335)",
-      "brand": "St1",
-      "address": "Oulunsalo Tetriläntie 2",
-      "city": "Oulu",
-      "lat": 64.9395882,
-      "lon": 25.4310055,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.894,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.004,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.209,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "re85",
-          "price": 1.335,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-186",
-      "name": "ABC, Pateniemi Väliahontie 62",
+      "id": "station-2307",
+      "name": "ABC, Kello Kissaojankuja 2",
       "brand": "ABC",
-      "address": "Pateniemi Väliahontie 62",
+      "address": "Kello Kissaojankuja 2",
       "city": "Oulu",
-      "lat": 65.0803132,
-      "lon": 25.4080673,
+      "lat": 65.1293131,
+      "lon": 25.3572347,
       "prices": [
         {
           "type": "95",
@@ -2572,115 +2709,7 @@
         },
         {
           "type": "diesel",
-          "price": 2.244,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-969",
-      "name": "Shell, Pateniemi Kaijantie 1 (*E99+)",
-      "brand": "Shell",
-      "address": "Pateniemi Kaijantie 1",
-      "city": "Oulu",
-      "lat": 65.0914297,
-      "lon": 25.4151149,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.895,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.008,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.221,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-971",
-      "name": "St1, Knuutilankankaantie 1",
-      "brand": "St1",
-      "address": "Knuutilankankaantie 1",
-      "city": "Oulu",
-      "lat": 64.9965001,
-      "lon": 25.5548526,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.854,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 1.964,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.169,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-1113",
-      "name": "Seo, Revontie 1",
-      "brand": "Seo",
-      "address": "Revontie 1",
-      "city": "Oulu",
-      "lat": 65.1759264,
-      "lon": 25.3515069,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.929,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.049,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.201,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-2660",
-      "name": "ABC, Kaakkuri Palokankaantie 301",
-      "brand": "ABC",
-      "address": "Kaakkuri Palokankaantie 301",
-      "city": "Oulu",
-      "lat": 64.9642846,
-      "lon": 25.545165,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.882,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 1.992,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.209,
+          "price": 2.234,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         }
       ],
@@ -2714,27 +2743,81 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
     },
     {
-      "id": "station-2307",
-      "name": "ABC, Kello Kissaojankuja 2",
+      "id": "station-2660",
+      "name": "ABC, Kaakkuri Palokankaantie 301",
       "brand": "ABC",
-      "address": "Kello Kissaojankuja 2",
+      "address": "Kaakkuri Palokankaantie 301",
       "city": "Oulu",
-      "lat": 65.1293131,
-      "lon": 25.3572347,
+      "lat": 64.9642846,
+      "lon": 25.545165,
       "prices": [
         {
           "type": "95",
-          "price": 1.92,
+          "price": 1.882,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         },
         {
           "type": "98",
-          "price": 2.03,
+          "price": 1.992,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         },
         {
           "type": "diesel",
-          "price": 2.234,
+          "price": 2.209,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-971",
+      "name": "St1, Knuutilankankaantie 1",
+      "brand": "St1",
+      "address": "Knuutilankankaantie 1",
+      "city": "Oulu",
+      "lat": 64.9965001,
+      "lon": 25.5548526,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.854,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 1.964,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.169,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-969",
+      "name": "Shell, Pateniemi Kaijantie 1 (*E99+)",
+      "brand": "Shell",
+      "address": "Pateniemi Kaijantie 1",
+      "city": "Oulu",
+      "lat": 65.0914297,
+      "lon": 25.4151149,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.895,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.008,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.221,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         }
       ],
@@ -2767,97 +2850,6 @@
         {
           "type": "re85",
           "price": 1.774,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-1866",
-      "name": "St1, Karjasilta Poratie 1 (Re85 1.318)",
-      "brand": "St1",
-      "address": "Karjasilta Poratie 1",
-      "city": "Oulu",
-      "lat": 64.9967841,
-      "lon": 25.4815918,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.869,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 1.979,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.184,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "re85",
-          "price": 1.318,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-306",
-      "name": "ABC, S-Market Ylikiiminki Harjutie 21",
-      "brand": "ABC",
-      "address": "S-Market Ylikiiminki Harjutie 21",
-      "city": "Oulu",
-      "lat": 65.0289168,
-      "lon": 26.1558759,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.933,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.053,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.254,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
-      "id": "station-184",
-      "name": "ABC, Prisma Limingantulli Nuottasaarentie 1 (E85 1.790)",
-      "brand": "ABC",
-      "address": "Prisma Limingantulli Nuottasaarentie 1",
-      "city": "Oulu",
-      "lat": 64.9943549,
-      "lon": 25.4618692,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.882,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 1.992,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.2,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "re85",
-          "price": 1.79,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         }
       ],
@@ -2913,17 +2905,27 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
     },
     {
-      "id": "station-2312",
-      "name": "ABC, Yli-Ii Karjalantie",
+      "id": "station-306",
+      "name": "ABC, S-Market Ylikiiminki Harjutie 21",
       "brand": "ABC",
-      "address": "Yli-Ii Karjalantie",
+      "address": "S-Market Ylikiiminki Harjutie 21",
       "city": "Oulu",
-      "lat": 65.3687902,
-      "lon": 25.8180401,
+      "lat": 65.0289168,
+      "lon": 26.1558759,
       "prices": [
         {
+          "type": "95",
+          "price": 1.933,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.053,
+          "updatedAt": "2026-12-17T10:00:00.000Z"
+        },
+        {
           "type": "diesel",
-          "price": 2.399,
+          "price": 2.254,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         }
       ],
@@ -2947,13 +2949,13 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
     },
     {
-      "id": "station-2112",
-      "name": "Neste Oil, Oulunsalo Karhuojantie 2",
+      "id": "station-2005",
+      "name": "Neste Oil Express, Limingantulli Nuottasaarentie 2",
       "brand": "Neste",
-      "address": "Oulunsalo Karhuojantie 2",
+      "address": "Limingantulli Nuottasaarentie 2",
       "city": "Oulu",
-      "lat": 64.9348124,
-      "lon": 25.40278,
+      "lat": 64.9970405,
+      "lon": 25.462771,
       "prices": [
         {
           "type": "diesel",
@@ -2964,13 +2966,13 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
     },
     {
-      "id": "station-2005",
-      "name": "Neste Oil Express, Limingantulli Nuottasaarentie 2",
+      "id": "station-2112",
+      "name": "Neste Oil, Oulunsalo Karhuojantie 2",
       "brand": "Neste",
-      "address": "Limingantulli Nuottasaarentie 2",
+      "address": "Oulunsalo Karhuojantie 2",
       "city": "Oulu",
-      "lat": 64.9970405,
-      "lon": 25.462771,
+      "lat": 64.9348124,
+      "lon": 25.40278,
       "prices": [
         {
           "type": "diesel",
@@ -3177,6 +3179,87 @@
           "type": "re85",
           "price": 1.605,
           "updatedAt": "2026-12-17T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Tampereen_seutu"
+    },
+    {
+      "id": "station-519",
+      "name": "St1, Lielahti Taninkatu 8 (Re85 1.382)",
+      "brand": "St1",
+      "address": "Lielahti Taninkatu 8",
+      "city": "Tampere",
+      "lat": 61.5179698,
+      "lon": 23.6601661,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.819,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.203,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.382,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Tampereen_seutu"
+    },
+    {
+      "id": "station-521",
+      "name": "St1, Myllypuro Kolmihaarankatu 6, 3-tie",
+      "brand": "St1",
+      "address": "Myllypuro Kolmihaarankatu 6, 3-tie",
+      "city": "Tampere",
+      "lat": 61.5039859,
+      "lon": 23.5790641,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.819,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 1.929,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.203,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Tampereen_seutu"
+    },
+    {
+      "id": "station-2302",
+      "name": "St1, Pappila Teiskontie 61, 12-tie",
+      "brand": "St1",
+      "address": "Pappila Teiskontie 61, 12-tie",
+      "city": "Tampere",
+      "lat": 61.5037807,
+      "lon": 23.8612483,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.799,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 1.969,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.164,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         }
       ],
       "sourceUrl": "https://polttoaine.net/index.php?t=Tampereen_seutu"
@@ -4100,17 +4183,17 @@
         {
           "type": "95",
           "price": 2.014,
-          "updatedAt": "2026-12-18T06:15:09.417Z"
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         },
         {
           "type": "98",
           "price": 2.124,
-          "updatedAt": "2026-12-18T06:15:09.417Z"
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         },
         {
           "type": "diesel",
           "price": 2.384,
-          "updatedAt": "2026-12-18T06:15:09.417Z"
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         }
       ],
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
@@ -4342,6 +4425,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
     },
     {
+      "id": "station-x-raasepori-neste-express-karjaa-uikkukuja-4",
+      "name": "Neste Express, Karjaa Uikkukuja 4",
+      "brand": "Neste",
+      "address": "Karjaa Uikkukuja 4",
+      "city": "Raasepori",
+      "lat": 60.0525585,
+      "lon": 23.6459313,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.811,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 1.921,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.115,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
+    },
+    {
       "id": "station-x-kirkkonummi-abc-munkinmaentie-29",
       "name": "ABC, Munkinmäentie 29 (E85 1.660)",
       "brand": "ABC",
@@ -4401,6 +4511,65 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
     },
     {
+      "id": "station-x-raasepori-st1-karjaa-lepinpellonkatu-1",
+      "name": "St1, Karjaa Lepinpellonkatu 1",
+      "brand": "St1",
+      "address": "Karjaa Lepinpellonkatu 1",
+      "city": "Raasepori",
+      "lat": 60.0537811,
+      "lon": 23.6482649,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.821,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 1.931,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.127,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
+    },
+    {
+      "id": "station-x-oulu-st1-automuseontie-1",
+      "name": "St1, Automuseontie 1 (Re85 1.764)",
+      "brand": "St1",
+      "address": "Automuseontie 1",
+      "city": "Oulu",
+      "lat": 64.9625016,
+      "lon": 25.5032582,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.822,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "98",
+          "price": 1.942,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.146,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        },
+        {
+          "type": "re85",
+          "price": 1.764,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
+    },
+    {
       "id": "station-x-kirkkonummi-st1-masala-salmitie-1",
       "name": "St1, Masala Salmitie 1",
       "brand": "St1",
@@ -4422,65 +4591,6 @@
         {
           "type": "diesel",
           "price": 2.176,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
-    },
-    {
-      "id": "station-x-alavus-kylakaupan-bensa-asema-tuuri-aspinmaentie-6",
-      "name": "Kyläkaupan Bensa-asema, Tuuri Aspinmäentie 6",
-      "brand": "Kyläkaupan",
-      "address": "Tuuri Aspinmäentie 6",
-      "city": "Alavus",
-      "lat": 62.5982045,
-      "lon": 23.7260414,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.829,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 1.899,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.059,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
-    },
-    {
-      "id": "station-x-oulu-st1-automuseontie-1",
-      "name": "St1, Automuseontie 1 (Re85 1.764)",
-      "brand": "St1",
-      "address": "Automuseontie 1",
-      "city": "Oulu",
-      "lat": 64.9625016,
-      "lon": 25.5032582,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.832,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 1.942,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.156,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "re85",
-          "price": 1.764,
           "updatedAt": "2026-12-17T10:00:00.000Z"
         }
       ],
@@ -4541,33 +4651,6 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
     },
     {
-      "id": "station-x-oulu-st1-kiiminki-jaali-kuusamontie-1297",
-      "name": "St1, Kiiminki, Jääli Kuusamontie 1297 (*E99+)",
-      "brand": "St1",
-      "address": "Kiiminki, Jääli Kuusamontie 1297",
-      "city": "Oulu",
-      "lat": 65.1006461,
-      "lon": 25.6914477,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.895,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.008,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.221,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
-    },
-    {
       "id": "station-x-oulu-abc-s-market-kastelli-aapistie-2",
       "name": "ABC, S-Market Kastelli Aapistie 2 (E85 1.843)",
       "brand": "ABC",
@@ -4578,23 +4661,40 @@
       "prices": [
         {
           "type": "95",
-          "price": 1.896,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
+          "price": 1.895,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         },
         {
           "type": "98",
-          "price": 2.016,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
+          "price": 2.015,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         },
         {
           "type": "diesel",
-          "price": 2.247,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
+          "price": 2.215,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         },
         {
           "type": "re85",
           "price": 1.843,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
+          "updatedAt": "2026-12-18T08:11:57.087Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
+    },
+    {
+      "id": "station-x-oulu-st1-kiiminki-jaali-kuusamontie-1297",
+      "name": "St1, Kiiminki, Jääli Kuusamontie 1297 (*E99+)",
+      "brand": "St1",
+      "address": "Kiiminki, Jääli Kuusamontie 1297",
+      "city": "Oulu",
+      "lat": 65.1006461,
+      "lon": 25.6914477,
+      "prices": [
+        {
+          "type": "diesel",
+          "price": 2.229,
+          "updatedAt": "2026-12-18T08:11:57.087Z"
         }
       ],
       "sourceUrl": "https://polttoaine.net/index.php?t=Oulun_seutu"
