@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T04:10:18.082Z",
+  "lastUpdated": "2026-12-20T06:13:41.486Z",
   "stations": [
     {
       "id": "station-2763",
@@ -1095,6 +1095,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
     },
     {
+      "id": "station-1651",
+      "name": "Neste Oil Express, Siltamäki Kirkkotie 2",
+      "brand": "Neste",
+      "address": "Siltamäki Kirkkotie 2",
+      "city": "Vantaa",
+      "lat": 60.271302,
+      "lon": 24.974999,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.929,
+          "updatedAt": "2026-12-20T06:13:41.486Z"
+        },
+        {
+          "type": "98",
+          "price": 2.039,
+          "updatedAt": "2026-12-20T06:13:41.486Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.289,
+          "updatedAt": "2026-12-20T06:13:41.486Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
+    },
+    {
       "id": "station-791",
       "name": "Neste, Tammisto Valimotie 10",
       "brand": "Neste",
@@ -1111,33 +1138,6 @@
         {
           "type": "diesel",
           "price": 2.299,
-          "updatedAt": "2026-12-19T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
-    },
-    {
-      "id": "station-1651",
-      "name": "Neste Oil Express, Siltamäki Kirkkotie 2",
-      "brand": "Neste",
-      "address": "Siltamäki Kirkkotie 2",
-      "city": "Vantaa",
-      "lat": 60.271302,
-      "lon": 24.974999,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.929,
-          "updatedAt": "2026-12-19T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.039,
-          "updatedAt": "2026-12-19T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.289,
           "updatedAt": "2026-12-19T10:00:00.000Z"
         }
       ],
