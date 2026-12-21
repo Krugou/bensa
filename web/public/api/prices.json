@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T04:11:59.428Z",
+  "lastUpdated": "2026-12-21T06:21:11.864Z",
   "stations": [
     {
       "id": "station-2763",
@@ -3311,6 +3311,50 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Turun_seutu"
     },
     {
+      "id": "station-1742",
+      "name": "Neste Oil, Kurjenmäki Kaskentie 2",
+      "brand": "Neste",
+      "address": "Kurjenmäki Kaskentie 2",
+      "city": "Turku",
+      "lat": 60.4417733,
+      "lon": 22.2801957,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.989,
+          "updatedAt": "2026-12-20T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.089,
+          "updatedAt": "2026-12-20T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Turun_seutu"
+    },
+    {
+      "id": "station-1961",
+      "name": "MPlus, Rieskalähteentie 91",
+      "brand": "MPlus",
+      "address": "Rieskalähteentie 91",
+      "city": "Turku",
+      "lat": 60.4764234,
+      "lon": 22.2569514,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.977,
+          "updatedAt": "2026-12-20T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.077,
+          "updatedAt": "2026-12-20T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=Turun_seutu"
+    },
+    {
       "id": "station-1743",
       "name": "ABC, Koulukatu 29 (E85 1.728)",
       "brand": "ABC",
@@ -3550,28 +3594,6 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=Turun_seutu"
     },
     {
-      "id": "station-1742",
-      "name": "Neste Oil, Kurjenmäki Kaskentie 2",
-      "brand": "Neste",
-      "address": "Kurjenmäki Kaskentie 2",
-      "city": "Turku",
-      "lat": 60.4417733,
-      "lon": 22.2801957,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.907,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.017,
-          "updatedAt": "2026-12-17T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?t=Turun_seutu"
-    },
-    {
       "id": "station-x-vantaa-st1-malmarinpolku-2",
       "name": "St1, Malmarinpolku 2",
       "brand": "St1",
@@ -3739,13 +3761,13 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
     },
     {
-      "id": "station-x-riihimaki-st1-lidl-petsamo-karankatu-15",
-      "name": "St1, Lidl Petsamo Karankatu 15",
-      "brand": "St1",
-      "address": "Lidl Petsamo Karankatu 15",
+      "id": "station-x-riihimaki-shellexpress-et-viertotie-kaarlonkatu-1",
+      "name": "ShellExpress, Et. Viertotie Kaarlonkatu 1",
+      "brand": "ShellExpress",
+      "address": "Et. Viertotie Kaarlonkatu 1",
       "city": "Riihimäki",
-      "lat": 60.7470212,
-      "lon": 24.7804368,
+      "lat": 60.7297039,
+      "lon": 24.7655974,
       "prices": [
         {
           "type": "95",
@@ -3766,13 +3788,13 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
     },
     {
-      "id": "station-x-riihimaki-shellexpress-et-viertotie-kaarlonkatu-1",
-      "name": "ShellExpress, Et. Viertotie Kaarlonkatu 1",
-      "brand": "ShellExpress",
-      "address": "Et. Viertotie Kaarlonkatu 1",
+      "id": "station-x-riihimaki-st1-lidl-petsamo-karankatu-15",
+      "name": "St1, Lidl Petsamo Karankatu 15",
+      "brand": "St1",
+      "address": "Lidl Petsamo Karankatu 15",
       "city": "Riihimäki",
-      "lat": 60.7297039,
-      "lon": 24.7655974,
+      "lat": 60.7470212,
+      "lon": 24.7804368,
       "prices": [
         {
           "type": "95",
