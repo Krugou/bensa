@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T04:10:27.313Z",
+  "lastUpdated": "2026-12-22T06:16:10.345Z",
   "stations": [
     {
       "id": "station-1760",
@@ -535,6 +535,33 @@
           "type": "re85",
           "price": 1.728,
           "updatedAt": "2026-12-18T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
+    },
+    {
+      "id": "station-1669",
+      "name": "Neste, Kannelmäki Laulukuja 2",
+      "brand": "Neste",
+      "address": "Kannelmäki Laulukuja 2",
+      "city": "Helsinki",
+      "lat": 60.2378119,
+      "lon": 24.8889152,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.07,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
+        },
+        {
+          "type": "98",
+          "price": 2.18,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.424,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
         }
       ],
       "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
@@ -3534,6 +3561,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
     },
     {
+      "id": "station-x-vihti-abc-kirkonkyla-vihdintie-3",
+      "name": "ABC, Kirkonkylä Vihdintie 3 (E85 )",
+      "brand": "ABC",
+      "address": "Kirkonkylä Vihdintie 3",
+      "city": "Vihti",
+      "lat": 60.3353622,
+      "lon": 24.3214576,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.11,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
+        },
+        {
+          "type": "98",
+          "price": 2.21,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.47,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
+    },
+    {
       "id": "station-x-riihimaki-neste-et-viertotie-kulmalan-puistokatu-10",
       "name": "Neste, Et. Viertotie Kulmalan Puistokatu 10",
       "brand": "Neste",
@@ -3614,23 +3668,6 @@
         {
           "type": "re85",
           "price": 1.784,
-          "updatedAt": "2026-12-21T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
-    },
-    {
-      "id": "station-x-tohmajarvi-abc-s-market-hainarintie-1",
-      "name": "ABC, S-Market Hainarintie 1",
-      "brand": "ABC",
-      "address": "S-Market Hainarintie 1",
-      "city": "Tohmajärvi",
-      "lat": 62.2256053,
-      "lon": 30.3358613,
-      "prices": [
-        {
-          "type": "95",
-          "price": 2.105,
           "updatedAt": "2026-12-21T10:00:00.000Z"
         }
       ],
@@ -3784,6 +3821,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
     },
     {
+      "id": "station-x-vihti-neste-oil-express-siippoo-vanha-porintie-1371",
+      "name": "Neste Oil Express, Siippoo Vanha Porintie 1371",
+      "brand": "Neste",
+      "address": "Siippoo Vanha Porintie 1371",
+      "city": "Vihti",
+      "lat": 60.4109315,
+      "lon": 24.4519602,
+      "prices": [
+        {
+          "type": "95",
+          "price": 1.939,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
+        },
+        {
+          "type": "98",
+          "price": 2.049,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.264,
+          "updatedAt": "2026-12-22T06:16:10.345Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
+    },
+    {
       "id": "station-x-vihti-st1-nummela-harkoilantie",
       "name": "St1, Nummela Härköiläntie",
       "brand": "St1",
@@ -3849,33 +3913,6 @@
         {
           "type": "95",
           "price": 1.948,
-          "updatedAt": "2026-12-21T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20halvinta"
-    },
-    {
-      "id": "station-x-vihti-neste-oil-express-siippoo-vanha-porintie-1371",
-      "name": "Neste Oil Express, Siippoo Vanha Porintie 1371",
-      "brand": "Neste",
-      "address": "Siippoo Vanha Porintie 1371",
-      "city": "Vihti",
-      "lat": 60.4109315,
-      "lon": 24.4519602,
-      "prices": [
-        {
-          "type": "95",
-          "price": 1.949,
-          "updatedAt": "2026-12-21T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.059,
-          "updatedAt": "2026-12-21T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.274,
           "updatedAt": "2026-12-21T10:00:00.000Z"
         }
       ],
