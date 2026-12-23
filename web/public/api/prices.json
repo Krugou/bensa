@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T06:15:35.826Z",
+  "lastUpdated": "2026-12-23T08:12:24.758Z",
   "stations": [
     {
       "id": "station-84",
@@ -4171,6 +4171,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
     },
     {
+      "id": "station-x-kemionsaari-seapoint-dalsbruk-strandvagen-1",
+      "name": "Seapoint, Dalsbruk Strandvägen 1",
+      "brand": "Seapoint",
+      "address": "Dalsbruk Strandvägen 1",
+      "city": "Kemiönsaari",
+      "lat": 0,
+      "lon": 0,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.227,
+          "updatedAt": "2026-12-23T08:12:24.758Z"
+        },
+        {
+          "type": "98",
+          "price": 2.331,
+          "updatedAt": "2026-12-23T08:12:24.758Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.495,
+          "updatedAt": "2026-12-23T08:12:24.758Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
+    },
+    {
       "id": "station-x-riihimaki-neste-et-viertotie-kulmalan-puistokatu-10",
       "name": "Neste, Et. Viertotie Kulmalan Puistokatu 10",
       "brand": "Neste",
@@ -4455,33 +4482,6 @@
         {
           "type": "diesel",
           "price": 2.417,
-          "updatedAt": "2026-12-22T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
-    },
-    {
-      "id": "station-x-vihti-abc-kirkonkyla-vihdintie-3",
-      "name": "ABC, Kirkonkylä Vihdintie 3 (E85 )",
-      "brand": "ABC",
-      "address": "Kirkonkylä Vihdintie 3",
-      "city": "Vihti",
-      "lat": 60.3353622,
-      "lon": 24.3214576,
-      "prices": [
-        {
-          "type": "95",
-          "price": 2.072,
-          "updatedAt": "2026-12-22T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.172,
-          "updatedAt": "2026-12-22T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.456,
           "updatedAt": "2026-12-22T10:00:00.000Z"
         }
       ],
