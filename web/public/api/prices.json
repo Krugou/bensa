@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T10:09:24.276Z",
+  "lastUpdated": "2026-12-25T12:12:26.259Z",
   "stations": [
     {
       "id": "station-1986",
@@ -3695,6 +3695,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?t=PK-Seutu"
     },
     {
+      "id": "station-x-ahtari-abc-oikotie-8",
+      "name": "ABC, Oikotie 8",
+      "brand": "ABC",
+      "address": "Oikotie 8",
+      "city": "Ähtäri",
+      "lat": 62.5500237,
+      "lon": 24.0865607,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.092,
+          "updatedAt": "2026-12-25T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.208,
+          "updatedAt": "2026-12-25T10:00:00.000Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.417,
+          "updatedAt": "2026-12-25T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
+    },
+    {
       "id": "station-x-ahtari-neste-myllymaentie-37",
       "name": "Neste, Myllymäentie 37",
       "brand": "Neste",
@@ -3775,33 +3802,6 @@
         {
           "type": "re85",
           "price": 1.558,
-          "updatedAt": "2026-12-24T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
-    },
-    {
-      "id": "station-x-vihti-abc-kirkonkyla-vihdintie-3",
-      "name": "ABC, Kirkonkylä Vihdintie 3 (E85 )",
-      "brand": "ABC",
-      "address": "Kirkonkylä Vihdintie 3",
-      "city": "Vihti",
-      "lat": 60.3353622,
-      "lon": 24.3214576,
-      "prices": [
-        {
-          "type": "95",
-          "price": 2.052,
-          "updatedAt": "2026-12-24T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.152,
-          "updatedAt": "2026-12-24T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.395,
           "updatedAt": "2026-12-24T10:00:00.000Z"
         }
       ],
@@ -4007,6 +4007,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
     },
     {
+      "id": "station-x-vihti-abc-kirkonkyla-vihdintie-3",
+      "name": "ABC, Kirkonkylä Vihdintie 3 (E85 )",
+      "brand": "ABC",
+      "address": "Kirkonkylä Vihdintie 3",
+      "city": "Vihti",
+      "lat": 60.3353622,
+      "lon": 24.3214576,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.028,
+          "updatedAt": "2026-12-25T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.128,
+          "updatedAt": "2026-12-25T10:00:00.000Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.401,
+          "updatedAt": "2026-12-25T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
+    },
+    {
       "id": "station-x-vihti-neste-oil-express-siippoo-vanha-porintie-1371",
       "name": "Neste Oil Express, Siippoo Vanha Porintie 1371",
       "brand": "Neste",
@@ -4028,33 +4055,6 @@
         {
           "type": "diesel",
           "price": 2.334,
-          "updatedAt": "2026-12-24T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
-    },
-    {
-      "id": "station-x-vihti-st1-nummela-harkoilantie",
-      "name": "St1, Nummela Härköiläntie",
-      "brand": "St1",
-      "address": "Nummela Härköiläntie",
-      "city": "Vihti",
-      "lat": 0,
-      "lon": 0,
-      "prices": [
-        {
-          "type": "95",
-          "price": 2.017,
-          "updatedAt": "2026-12-24T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.127,
-          "updatedAt": "2026-12-24T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.349,
           "updatedAt": "2026-12-24T10:00:00.000Z"
         }
       ],
