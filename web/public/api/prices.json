@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:12:08.452Z",
+  "lastUpdated": "2026-12-26T14:07:52.636Z",
   "stations": [
     {
       "id": "station-1762",
@@ -4504,6 +4504,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
     },
     {
+      "id": "station-x-vihti-neste-myllylampi-hiidenmaentie-268",
+      "name": "Neste, Myllylampi Hiidenmäentie 268",
+      "brand": "Neste",
+      "address": "Myllylampi Hiidenmäentie 268",
+      "city": "Vihti",
+      "lat": 60.3103458,
+      "lon": 24.2454147,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.059,
+          "updatedAt": "2026-12-26T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.139,
+          "updatedAt": "2026-12-26T10:00:00.000Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.329,
+          "updatedAt": "2026-12-26T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
+    },
+    {
       "id": "station-x-pudasjarvi-abc-varsitie-2",
       "name": "ABC, Varsitie 2 (E85 1.784)",
       "brand": "ABC",
@@ -4676,6 +4703,33 @@
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
     },
     {
+      "id": "station-x-ahvenanmaa-aland-abc-marienhamn-vastra-utfarten",
+      "name": "ABC, Marienhamn Västra utfarten",
+      "brand": "ABC",
+      "address": "Marienhamn Västra utfarten",
+      "city": "Ahvenanmaa/Åland",
+      "lat": 0,
+      "lon": 0,
+      "prices": [
+        {
+          "type": "95",
+          "price": 2.029,
+          "updatedAt": "2026-12-26T10:00:00.000Z"
+        },
+        {
+          "type": "98",
+          "price": 2.139,
+          "updatedAt": "2026-12-26T10:00:00.000Z"
+        },
+        {
+          "type": "diesel",
+          "price": 2.389,
+          "updatedAt": "2026-12-26T10:00:00.000Z"
+        }
+      ],
+      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
+    },
+    {
       "id": "station-x-valtimo-abc-kajaanintie-110",
       "name": "Abc, Kajaanintie 110 (E85 1.558)",
       "brand": "Abc",
@@ -4769,33 +4823,6 @@
           "type": "diesel",
           "price": 2.329,
           "updatedAt": "2026-12-25T10:00:00.000Z"
-        }
-      ],
-      "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
-    },
-    {
-      "id": "station-x-vihti-neste-oil-express-siippoo-vanha-porintie-1371",
-      "name": "Neste Oil Express, Siippoo Vanha Porintie 1371",
-      "brand": "Neste",
-      "address": "Siippoo Vanha Porintie 1371",
-      "city": "Vihti",
-      "lat": 60.4109315,
-      "lon": 24.4519602,
-      "prices": [
-        {
-          "type": "95",
-          "price": 2.02,
-          "updatedAt": "2026-12-26T10:00:00.000Z"
-        },
-        {
-          "type": "98",
-          "price": 2.13,
-          "updatedAt": "2026-12-26T10:00:00.000Z"
-        },
-        {
-          "type": "diesel",
-          "price": 2.334,
-          "updatedAt": "2026-12-26T10:00:00.000Z"
         }
       ],
       "sourceUrl": "https://polttoaine.net/index.php?cmd=20kalleinta"
